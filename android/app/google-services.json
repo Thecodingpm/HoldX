@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "747078753265",
+    "project_id": "holdx-f2ac3",
+    "storage_bucket": "holdx-f2ac3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747078753265:android:515f3d7bac10e1f94b8250",
+        "android_client_info": {
+          "package_name": "com.holdx.holdx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFaBL0KlkSN3rfWBhlDLh2HaoZcC5MbL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
